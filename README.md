@@ -1,5 +1,9 @@
 # Ashritha Chit Funds
 
+**[Open the Vercel preview](https://ashrithachitfund-kaf62912x-kushals-projects-aacabcc6.vercel.app)** · Vercel sign-in may be required.
+
+This review build uses fictional branch data and educational examples. Official contacts and legal disclosures are pending approval.
+
 Premium, responsive, frontend-only corporate information website. Part of Ashritha Group.
 
 ## Requirements
