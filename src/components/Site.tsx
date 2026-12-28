@@ -112,6 +112,10 @@ export function Footer() {
 export function PageShell({ children }: { children: React.ReactNode }) {
   return (
     <>
+      <div style={{background:"var(--navy)",color:"white",textAlign:"center",fontSize:14,padding:"7px 14px"}}>
+        <strong>Educational demo</strong> · Fictional branches and examples. No enrolment or payments.{" "}
+        <Link href="/disclosures" style={{textDecoration:"underline"}}>Draft disclosures</Link>
+      </div>
       <Header />
       <main>{children}</main>
       <Footer />
