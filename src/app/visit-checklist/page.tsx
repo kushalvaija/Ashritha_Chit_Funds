@@ -1,2 +1,23 @@
-import {PageHero} from "@/components/Site";import {VisitChecklist} from "@/components/Interactive";
-export default function Checklist(){return <><PageHero eyebrow="Customer resources" title="Your visit checklist." description="Select the questions you want to ask, add your own, and copy or print your list before a conversation."/><section className="section"><div className="container"><VisitChecklist/><p className="small muted spacer-top">Checklist interactions are device-only. No information is sent to Ashritha Chit Funds.</p></div></section></>}
+export const metadata = { title: "Visit Checklist" };
+import { PageHero } from "@/components/Site";
+import { VisitChecklist } from "@/components/Interactive";
+export default function Checklist() {
+  return (
+    <>
+      <PageHero
+        eyebrow="Customer resources"
+        title="Your visit checklist."
+        description="Select the questions you want to ask, add your own, and copy or print your list before a conversation."
+      />
+      <section className="section">
+        <div className="container">
+          <VisitChecklist />
+          <p className="small muted spacer-top">
+            Checklist interactions are device-only. No information is sent to
+            Ashritha Chit Funds.
+          </p>
+        </div>
+      </section>
+    </>
+  );
+}

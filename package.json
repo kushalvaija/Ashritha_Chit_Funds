@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "node preview.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
@@ -13,6 +13,8 @@
     "lint": "tsc --noEmit"
   },
   "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource-variable/playfair-display": "^6.0.1",
     "lucide-react": "^0.468.0",
     "next": "^15.5.9",
     "react": "^19.1.0",
@@ -26,6 +28,7 @@
     "@types/react-dom": "^19.1.0",
     "autoprefixer": "^10.4.21",
     "jsdom": "^26.1.0",
+    "serve-handler": "^6.1.8",
     "tailwindcss": "^4.1.18",
     "typescript": "^5.8.3",
     "vitest": "^3.2.4"

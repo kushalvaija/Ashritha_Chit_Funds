@@ -7,7 +7,7 @@ Premium, responsive, frontend-only corporate information website. Part of Ashrit
 
 ## Setup
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 Open http://localhost:3000.
@@ -16,9 +16,9 @@ Open http://localhost:3000.
 ```bash
 npm run typecheck
 npm test
+npm run build
 npx playwright install chromium
 npm run test:e2e
-npm run build
 ```
 
 ## Static deployment
@@ -47,5 +47,4 @@ Deploy the repository to Vercel with framework preset Next.js and build command 
 - Disclosure and privacy policy wording is marked as draft pending review.
 - No backend, member login, enrolment, KYC, payments, bidding, live draws, uploads, lead forms, CRM, database, chatbot, tracking or analytics.
 
-## Lockfile
-Generate and commit `package-lock.json` with `npm install` on a machine with npm registry access. The source package intentionally does not include a fabricated lockfile.
+Use npm start after building for a static preview at http://127.0.0.1:3010. Comparison URLs accept ?a=example-c&b=example-a. Keep indexing disabled until approval.
